@@ -1,0 +1,3 @@
+﻿using Foo;
+
+Beer.Cheers();
